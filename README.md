@@ -21,9 +21,6 @@ In addition to my technical skills, I am passionate about continuous learning an
 If you're looking for a solution engineer who is innovative, collaborative, and skilled, please feel free to connect with me. I would love the opportunity to discuss how I can help your business achieve its goals through custom solutions.
 
 <h1>Learning</h1>
-
-🔭 I’m currently working on `Finding Sensor Trust of Image and Time-Series Data with Anomaly Detection Technique.`
-
 🌱 I’m currently learning `AWS - Cloud Practitioner Certification Course`
 
 <h1>Tools & Libraries</h1>
