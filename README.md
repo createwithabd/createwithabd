@@ -1,87 +1,59 @@
-Hi 👋, I'm
-
+<h3>Hi 👋, I'm</h3>
 <h1>Abdullah Amjad</h1>
-<div style="margin-bottom: 1rem;">
-  <a href="#"> 
-    <img src="https://komarev.com/ghpvc/?username=createwithabd&color=9d4edd&style=for-the-badge"></img>
-  </a>
-  <a href="https://medium.com/@createwithabd"> 
-    <img src="https://img.shields.io/static/v1?&label=medium&message=post&style=for-the-badge&logo=medium&color=9d4edd"></img>
-  </a>
-    <a href="https://www.linkedin.com/in/abdamjad/"> 
-    <img src="https://img.shields.io/static/v1?&label=LinkedIn&message=Profile&style=for-the-badge&logo=linkedin&color=9d4edd"></img>
-  </a>
-</div>
 
-I am a `Technical Solution Engineer` with a passion for developing innovative solutions that help businesses solve complex problems. With `two years` of experience in the field, I have sharpen my skills in working with clients to understand their business requirements and developing solutions that meet those requirements.
-As a solution engineer, I am skilled in using a variety of technologies and tools to design and develop custom solutions that address unique business challenges. My expertise includes `Web App Development`, `automation` using `python` and `bash` scripts, `web scrapping`, `data collection`, `data analysis` using packages like `pandas`, `numPy` and `seaborn`. I am also familiar with various development frameworks, such as `React`, `Django`, `Flask`.
-
-In addition to my technical skills, I am passionate about continuous learning and development. I am always looking for new ways to improve my skills and stay up-to-date with the latest trends and technologies in the industry.
-
-If you're looking for a solution engineer who is innovative, collaborative, and skilled, please feel free to connect with me. I would love the opportunity to discuss how I can help your business achieve its goals through custom solutions.
-
-<h1>Learning</h1>
-🌱 I’m currently learning `AWS - Cloud Practitioner Certification Course`
-
-<h1>Tools & Libraries</h1>
-
-<table>
-
-<tr> 
-      <td> <img src='https://img.shields.io/static/v1?label=&labelColor=fbfaff&message=Python&color=5d7bd5&logo=python&style=for-the-badge' /></td>
-      <td> <img src='https://img.shields.io/static/v1?label=&labelColor=454955&message=Javascript&color=ffd400&logo=javascript&style=for-the-badge' /> </td>
-      <td> <img src='https://img.shields.io/static/v1?label=&labelColor=fbfaff&message=Html5&color=d36135&logo=HTML5&style=for-the-badge' /></td>
-      <td> <img src='https://img.shields.io/static/v1?label=&labelColor=454955&message=CSS&color=00509d&logo=CSS3&style=for-the-badge' /> </td>
-      <td> <img src='https://img.shields.io/static/v1?label=&labelColor=fbfaff&message=Node.js&color=38b000&logo=Node.js&style=for-the-badge' /></td>
-      <td> <img src='https://img.shields.io/static/v1?label=&labelColor=fdbe39&message=Express.js&color=ffe14c&style=for-the-badge' /> </td>
-      <td> <img src='https://img.shields.io/static/v1?label=&labelColor=454955&message=Node-RED&color=d1b2e0&logo=Node-RED&style=for-the-badge' /></td>
-</tr>
-
-<tr> 
-    <td> <img src='https://img.shields.io/static/v1?label=&labelColor=202020&message=C%2B%2B&color=fdc500&logo=C%2B%2B&style=for-the-badge' /> </td>
-    <td> <img src='https://img.shields.io/static/v1?label=&labelColor=d7263d&message=Pandas&color=090c9b&logo=pandas&style=for-the-badge' /> </td>
-    <td> <img src='https://img.shields.io/static/v1?label=&labelColor=24272b&message=scikit-learn&color=f18f01&logo=scikit-learn&style=for-the-badge' /></td>
-    <td> <img src='https://img.shields.io/static/v1?label=&labelColor=f7f9f9&message=Selenium&color=679436&logo=Selenium&style=for-the-badge' /> </td>
-    <td> <img src='https://img.shields.io/static/v1?label=&labelColor=9c3848&message=VsCode&color=0a85ed&logo=Visual%20Studio%20Code&style=for-the-badge' /></td>
-    <td> <img src='https://img.shields.io/static/v1?label=&labelColor=f39237&message=Express.js&color=9ee493&logo=PyCharm&style=for-the-badge' /> </td>
-    <td> <img src='https://img.shields.io/static/v1?label=&labelColor=eff2f1&message=BASH&color=20bf55&logo=GNU Bash&style=for-the-badge' /></td>
-
-</tr>
-
-</table>
-
-<br>
-
-<table >
-  <h1  >Github Stats</h1>
-  <tr >
-    <th> <img src="https://github-readme-stats.vercel.app/api?username=createwithabd&show_icons=true&icon_color=9d4edd&ring_color=9d4edd&line_height=30&title_color=9d4edd&bg_color=ede5fa&include_all_commits=False&hide=issues,contribs"/> </th>
-    <th> <img  src="https://github-readme-stats.vercel.app/api/top-langs/?username=createwithabd&card_width=350&title_color=9d4edd&bg_color=ede5fa&hide_progress=True"/> </th>
-  </tr>
-</table>
-<br>
-<p align='center'>
-<img  src="https://github-readme-streak-stats.herokuapp.com?user=createwithabd&theme=dark&mode=weekly&ring=f5811f&fire=ff6d00&background=ede5fa&dates=ba93dc&sideNums=d14081&sideLabels=934bdc&currStreakNum=d14081&currStreakLabel=934bdc"/>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=createwithabd&color=9d4edd&style=for-the-badge" alt="Profile views" />
+  <a href="https://medium.com/@createwithabd"><img src="https://img.shields.io/badge/Medium-Posts-9d4edd?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://www.linkedin.com/in/abdamjad/"><img src="https://img.shields.io/badge/LinkedIn-Profile-9d4edd?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="LinkedIn" /></a>
 </p>
 
-<!--
-<style>
+I'm an **IIoT Developer** with **4+ years of experience** helping foundry operations work smarter through connected technology. My work sits where shop-floor machinery meets data: collecting real-time signals, making sense of them, and turning insights into actions that actually move the needle.
 
-/* .subtitle{
-} */
-.div-set {
-    margin-bottom: 1rem;
-}
-.hi-title{
-    font-size: 25px;font-weight: bold;
-}
+## 🏭 What I do
 
-.my-name{
-    font-size: 42px;
-    color: #9d4edd;
-}
+- 📉 **Reduce scrap and optimize production** in foundries with systems that monitor the floor as it happens
+- 🔌 **Build industrial data pipelines** with `MQTT`, `OPC-UA`, `Python` and `C++` that pull from machines, sensors and controllers
+- 📊 **Deliver clean, structured data** into dashboards and databases that teams can rely on
+- ⚡ **Prototype fast** with `Streamlit`, put it in front of users early, and iterate on real feedback. Several of these prototypes have grown into full-scale production apps
+- 🐳 **Ship with `Docker`** so deployments are consistent, portable and production-ready from day one
 
-a {
-  padding-right: 10px
-}
-</style> -->
+## 🔭 What excites me
+
+The shift toward **Industry 4.0** and what **digital twin** technology means for heavy manufacturing. I enjoy taking a process that's run the same way for decades and giving it a data layer that makes it more predictable, efficient and resilient.
+
+## 🛠️ Tools & Libraries
+
+<p>
+  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" />
+  <img src="https://img.shields.io/badge/OPC%20UA-0A4F8C?style=for-the-badge" alt="OPC UA" />
+  <img src="https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white" alt="Node-RED" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <br />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <br />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <br />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMy4xNSAyLjU5IDE4LjIxLjIxYTEuNSAxLjUgMCAwIDAtMS43LjI5TDcuMDQgOS4xMyAyLjkyIDZhMSAxIDAgMCAwLTEuMjguMDZMLjMyIDcuMjZhMSAxIDAgMCAwIDAgMS40OEwzLjg5IDEyIC4zMiAxNS4yNmExIDEgMCAwIDAgMCAxLjQ4bDEuMzIgMS4yYTEgMSAwIDAgMCAxLjI4LjA2bDQuMTItMy4xMyA5LjQ3IDguNjRhMS41IDEuNSAwIDAgMCAxLjcuMjlsNC45NC0yLjM4YTEuNSAxLjUgMCAwIDAgLjg1LTEuMzVWMy45NGExLjUgMS41IDAgMCAwLS44NS0xLjM1Wk0xOCAxNy40NSAxMC44MiAxMiAxOCA2LjU1WiIvPjwvc3ZnPg==" alt="VS Code" />
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
+</p>
+
+## 📈 GitHub Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=createwithabd&show_icons=true&icon_color=9d4edd&ring_color=9d4edd&title_color=9d4edd&bg_color=ede5fa&hide=issues,contribs&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=createwithabd&layout=compact&title_color=9d4edd&bg_color=ede5fa&hide_border=true" alt="Top languages" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=createwithabd&mode=weekly&ring=9d4edd&fire=ff6d00&background=ede5fa&dates=7b2cbf&sideNums=d14081&sideLabels=934bdc&currStreakNum=d14081&currStreakLabel=934bdc&hide_border=true" alt="GitHub streak" />
+</p>
